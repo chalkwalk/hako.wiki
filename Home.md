@@ -6,7 +6,7 @@ once with the unit's own SYSTEM UPDATE, a launcher that starts apps, and an SDK 
 - **For owners:** install it, then try the apps people write: copy them to the unit's disk or a
   USB stick and pick one from the menu. With your own copy of Sonicware's firmware in `STOCK/`,
   the launcher starts the stock instrument too, without flashing, and can make it the default
-  ([Install](install), step 3). Going back for good is one SYSTEM UPDATE away
+  ([Keep the stock synth](keep-stock)). Going back for good is one SYSTEM UPDATE away
   ([Going back](going-back)).
 - **For developers:** the whole machine in plain C: a 372 MHz floating-point DSP, 64 MB of RAM,
   a 240x320 screen, 37 keys and buttons, five encoders, stereo audio in and out, USB. Build on
